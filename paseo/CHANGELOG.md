@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.21.4-1
+
+- **Paseo 0.21.4.** The base image moved from `0.21.3` to `0.21.4`
+  (`sha256:c6b49c09de812fcc04e577eb8eb541d3ab3a2b61c8ab7b73e46076781e751629`). Released automatically; the add-on itself is
+  unchanged since 0.21.3-1.
+
 ## 0.21.3-1
 
 - **Paseo 0.21.3.** The base image moved from `0.21.2` to `0.21.3`

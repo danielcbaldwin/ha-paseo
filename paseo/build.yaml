@@ -3,7 +3,7 @@
 # rejects digest references here (build_from must be a tag), so this is a tag --
 # the digest it resolved to at the time is recorded below for audit:
 #
-#   0.22.1 -> sha256:e5ccaff8580d48eb53693537f503713ca0cbeb91bf294a301de4fe4c7e613d48
+#   0.22.2 -> sha256:163ddb560fd4ba411873ce1da1f211a044ca76b2e163b3523a1e59d2c0ad2110
 #
 # Both architectures resolve from the same multi-arch index; the builder selects
 # the right platform.
@@ -13,8 +13,8 @@
 # the digest, and cuts a release. Keep the comment's `<version> -> sha256:<digest>`
 # shape: that workflow's sed patterns match on it. See DOCS.md, "Updating Paseo".
 build_from:
-  amd64: ghcr.io/getpaseo/paseo:0.22.1
-  aarch64: ghcr.io/getpaseo/paseo:0.22.1
+  amd64: ghcr.io/getpaseo/paseo:0.22.2
+  aarch64: ghcr.io/getpaseo/paseo:0.22.2
 
 labels:
   org.opencontainers.image.source: https://github.com/danielcbaldwin/ha-paseo

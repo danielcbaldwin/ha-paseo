@@ -10,8 +10,8 @@
 # Overridden by build.yaml's build_from under the Home Assistant builder. Kept in
 # step with it by .github/workflows/upstream-release.yaml, which matches on the
 # `<version> -> sha256:<digest>` shape of the comment below.
-# 0.23.0 -> sha256:2e0109d7737182de0448798dadf241c03bbb78714a5dc90baf5d942a71bbc067
-ARG BUILD_FROM=ghcr.io/getpaseo/paseo:0.23.0
+# 0.23.2 -> sha256:dc42c5f0c0ef0dc8a17a5d36ed781344b5a90f49e5c9c03321ce147fceec8c87
+ARG BUILD_FROM=ghcr.io/getpaseo/paseo:0.23.2
 FROM ${BUILD_FROM}
 
 ARG BUILD_ARCH=amd64
